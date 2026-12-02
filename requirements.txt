@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+tensorflow>=2.15
+matplotlib
+openpyxl
+python-docx
+jupyter
