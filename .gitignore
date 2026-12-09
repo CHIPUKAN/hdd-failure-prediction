@@ -1,0 +1,5 @@
+# временные файлы Word и Excel
+~$*
+# служебные файлы Python и Jupyter
+__pycache__/
+.ipynb_checkpoints/
